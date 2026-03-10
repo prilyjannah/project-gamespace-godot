@@ -1,0 +1,51 @@
+[gd_scene load_steps=7 format=3 uid="uid://cnpklhcxdklie"]
+
+[ext_resource type="Script" uid="uid://bma3hxpd1xuy3" path="res://scripts/player.gd" id="1_0wfyh"]
+[ext_resource type="Texture2D" uid="uid://8yuynhw8jb63" path="res://assets/ban.png" id="2_sugp2"]
+[ext_resource type="Texture2D" uid="uid://bsj4b51hi0v08" path="res://assets/tembok.jpeg" id="3_jyhfs"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_jyhfs"]
+radius = 69.0652
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tbgi4"]
+size = Vector2(1233, 125)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tefeu"]
+size = Vector2(1268.5, 108)
+
+[node name="Node2D" type="Node2D"]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="."]
+script = ExtResource("1_0wfyh")
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D"]
+position = Vector2(222.625, 444.875)
+scale = Vector2(0.170938, 0.169687)
+texture = ExtResource("2_sugp2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D"]
+position = Vector2(221, 443)
+shape = SubResource("CircleShape2D_jyhfs")
+
+[node name="lantai" type="StaticBody2D" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="lantai"]
+position = Vector2(640.5, 57)
+scale = Vector2(0.852667, 0.229969)
+texture = ExtResource("3_jyhfs")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="lantai"]
+position = Vector2(621.5, 586)
+shape = SubResource("RectangleShape2D_tbgi4")
+
+[node name="langit" type="StaticBody2D" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="langit"]
+position = Vector2(623.209, 582)
+scale = Vector2(0.830388, 0.25772)
+texture = ExtResource("3_jyhfs")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="langit"]
+position = Vector2(642, 54)
+shape = SubResource("RectangleShape2D_tefeu")
+debug_color = Color(0, 0.6, 0.701961, 0.384314)
